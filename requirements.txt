@@ -1,0 +1,8 @@
+# Install PyTorch first, matching your CUDA version (see README).
+ultralytics>=8.3
+torch>=2.3
+torchvision>=0.18
+onnx>=1.16
+onnxslim>=0.1.30
+onnxruntime>=1.18
+kaggle>=1.6

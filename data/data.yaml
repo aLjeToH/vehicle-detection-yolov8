@@ -1,0 +1,9 @@
+# Vehicle detection dataset config (YOLO format).
+# Paths are relative to this file's folder: put the dataset into data/vehicles/
+# (see data/README.md). Scripts pass the absolute path of this file to Ultralytics.
+train: vehicles/train/images
+val: vehicles/valid/images
+test: vehicles/test/images
+
+nc: 7
+names: ['bicycle', 'bus', 'car', 'motorbike', 'rickshaw', 'truck', 'van']
